@@ -25,7 +25,7 @@
   },
   "devDependencies": {
     "vite": "^6.0.0",
-    "vite-plugin-dts": "^4.0.0",
+    "vite-plugin-dts": "^5.0.3",
     "vitest": "^4.0.18",
     "eslint": "^9.39.2",
     "@eslint/js": "^9.39.2",
