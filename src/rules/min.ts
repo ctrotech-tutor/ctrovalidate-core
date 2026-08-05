@@ -6,7 +6,7 @@ import { RuleLogic } from '../types';
 export const min: RuleLogic = (value, params = []) => {
   if (value === null || value === undefined || value === '') return true;
 
-  if (!params[0]) {
+  if (params[0] === undefined || params[0] === null) {
     console.error(`[Ctrovalidate] Missing parameter for 'min' rule.`);
     return false;
   }
